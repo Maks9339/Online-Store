@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Избранное - Max Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <a href="index.html" class="logo"><img src="logo 1.png" class="logo-img"></a>
+                <div class="search">
+                    <input type="text" id="searchInput" placeholder="Поиск в избранном...">
+                    <button class="search-btn">🔍</button>
+                </div>
+                <div class="icons">
+                    <a style="color: red;" href="fav.html" class="icon-link">
+                        ❤ <span class="cart-count" id="favCount">0</span>
+                    </a>
+                    <a href="cart.html" class="icon-link">
+                        🛒 <span class="cart-count" id="cartCount">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="cart-page"> <div class="section-title">
+                <h2>Моё избранное</h2>
+            </div>
+            
+            <div id="favoriteGrid" class="product-grid">
+                </div>
+
+            <div id="emptyMsg" style="display:none; text-align: center; padding: 50px;">
+                <h3>В избранном пока ничего нет</h3>
+                <p style="margin: 15px 0; color: var(--gray);">Добавляйте товары сердечком, чтобы не потерять их.</p>
+                <a href="catalog.html" class="checkout-btn" style="text-decoration: none; display: inline-block; width: auto; padding: 12px 30px;">Перейти в каталог</a>
+            </div>
+        </div>
+    </main>
+
+    <script src="fav.js"></script>
+</body>
+</html>

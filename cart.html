@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина - Max Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <a href="index.html" class="logo"><img src="logo 1.png" class="logo-img"></a>
+                <nav class="header-nav">
+                    <ul><li><a href="index.html">Вернуться в магазин</a></li></ul>
+                </nav>
+                <div class="icons">
+                    <a style="color: red;" href="fav.html" class="icon-link">
+                        ❤ <span class="cart-count" id="favCount">0</span>
+                    </a>
+                    <a href="cart.html" class="icon-link">
+                        🛒 <span class="cart-count" id="cartCount">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container cart-page">
+        <h1 class="cart-title">Ваша корзина</h1>
+        
+        <div class="cart-container" id="cartContent">
+            <div id="cartList" class="cart-items-list"></div>
+
+            <div class="cart-summary" id="cartSummaryBlock" style="display: none;">
+                <div class="summary-row">
+                    <span>Доставка:</span>
+                    <span style="color: #28a745; font-weight: 600;">Бесплатно</span>
+                </div>
+                <div class="summary-total">
+                    <span>Итого:</span>
+                    <span><span id="totalPrice">0</span> ₽</span>
+                </div>
+                <button class="checkout-btn" id="checkoutBtn">Оформить заказ</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="cart.js"></script>
+</body>
+</html>

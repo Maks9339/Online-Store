@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Max Store — Лучшие товары</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <a href="index.html" class="logo">
+                    <img src="logo 1.png" id="logo1" alt="Max Store" class="logo-img">
+                </a>
+
+                <div class="search">
+                    <input type="text" placeholder="Найти технику, одежду..." id="search-input">
+                    <button class="search-btn">🔍</button>
+                </div>
+
+                <div class="icons">
+                    <a style="color: red;" href="fav.html" class="icon-link">
+                        ❤ <span class="cart-count" id="favCount">0</span>
+                    </a>
+                    <a href="cart.html" class="icon-link">
+                        🛒 <span class="cart-count" id="cartCount">0</span>
+                    </a>
+                </div>
+            </div>
+
+            <nav class="header-nav">
+                <ul>
+                    <li><a href="index.html" class="active">Главная</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                    <li><a href="#">Акции(Нету)</a></li>
+                    <li><a href="#">Контакты(Нету)</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Новая коллекция техники</h1>
+                    <p>Скидки до 30% на все аксессуары только на этой неделе.</p>
+                    <a href="catalog.html" class="btn-primary">В каталог</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="products">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Популярные товары</h2>
+                    <a href="catalog.html">Смотреть все</a>
+                </div>
+                <div class="product-grid" id="productGrid">
+                    </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

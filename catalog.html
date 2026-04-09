@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог - Max Store</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .catalog-container {
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            gap: 30px;
+            padding: 40px 0;
+        }
+        .filter-sidebar {
+            background: var(--white);
+            padding: 20px;
+            border-radius: var(--radius);
+            height: fit-content;
+            box-shadow: var(--shadow-sm);
+        }
+        .filter-title {
+            font-weight: 700;
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+        .category-list {
+            list-style: none;
+        }
+        .category-item {
+            padding: 10px 0;
+            cursor: pointer;
+            color: var(--gray);
+            transition: 0.2s;
+        }
+        .category-item:hover, .category-item.active {
+            color: var(--primary);
+            font-weight: 600;
+        }
+        @media (max-width: 768px) {
+            .catalog-container { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <a href="index.html" class="logo"><img src="logo 1.png" class="logo-img"></a>
+                <div class="search">
+                    <input type="text" id="searchInput" placeholder="Поиск товаров...">
+                    <button class="search-btn">🔍</button>
+                </div>
+                <div class="icons">
+                    <a href="cart.html" class="icon-link">
+                        🛒 <span class="cart-count" id="cartCount">0</span>
+                    </a>
+                </div>
+                <nav class="header-nav">
+                    <ul id="return"><li><a href="index.html">Вернуться в магазин</a></li></ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="catalog-container">
+            <aside class="filter-sidebar">
+                <div class="filter-title">Категории</div>
+                <ul class="category-list" id="categoryList">
+                    <li class="category-item active" data-category="all">Все товары</li>
+                    <li class="category-item" data-category="Электроника">Электроника</li>
+                    <li class="category-item" data-category="Одежда">Одежда</li>
+                    <li class="category-item" data-category="Обувь">Обувь</li>
+                    <li class="category-item" data-category="Дом">Дом</li>
+                </ul>
+            </aside>
+
+            <section>
+                <div class="section-title">
+                    <h2 id="catalogTitle">Все товары</h2>
+                </div>
+                <div class="product-grid" id="productGrid">
+                    </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="catalog.js"></script>
+</body>
+</html>

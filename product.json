@@ -1,0 +1,72 @@
+[
+  {
+    "id": "1",
+    "name": "Кроссовки Nike Air Force 1",
+    "price": 12990,
+    "oldPrice": 15990,
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600"
+  },
+  {
+    "id": "2",
+    "name": "Худи Oversize Supreme",
+    "price": 4590,
+    "oldPrice": 5990,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600"
+  },
+  {
+    "id": "3",
+    "name": "Смартфон CAMON 40 256+8 ГБ черный (Galaxy Black)",
+    "price": 16117,
+    "oldPrice": 20844,
+    "image": "https://alm-basket-cdn-02.geobasket.net/vol4380/part438027/438027960/images/big/1.webp"
+  },
+  {
+    "id": "4",
+    "name": "POVA 7 Neo 8+128GB",
+    "price": 12198,
+    "oldPrice": 25976,
+    "image": "https://alm-basket-cdn-02.geobasket.net/vol5290/part529070/529070760/images/big/1.webp"
+  },
+  {
+    "id": "5",
+    "name": "Джинсы багги широкие оверсайз",
+    "price": 2479,
+    "oldPrice": 7500,
+    "image": "https://basket-38.wbbasket.ru/vol8339/part833957/833957236/images/big/1.webp"
+  },
+  {
+    "id": "6",
+    "name": "Кресло игровое KNIGHT ВОЛК черный",
+    "price": 7174,
+    "oldPrice": 15900,
+    "image": "https://basket-34.wbbasket.ru/vol7213/part721317/721317842/images/big/1.webp"
+  },
+  {
+    "id": "7",
+    "name": "Люстра потолочная светодиодная с пультом на кухню",
+    "price": 2140,
+    "oldPrice": 8457,
+    "image": "https://alm-basket-cdn-03.geobasket.net/vol1590/part159078/159078396/images/big/1.webp"
+  },
+  {
+    "id": "8",
+    "name": "Шампунь для волос женский и бальзам",
+    "price": 942,
+    "oldPrice": 1643,
+    "image": "https://alm-basket-cdn-03.geobasket.net/vol1750/part175088/175088486/images/big/1.webp"
+  },
+  {
+    "id": "9",
+    "name": "Алюминиевая лестница трансформер 4х4 стремянка 4,38м",
+    "price": 7415,
+    "oldPrice": 15000,
+    "image": "https://alm-basket-cdn-01.geobasket.net/vol1680/part168087/168087349/images/big/1.webp"
+  },
+  {
+    "id": "10",
+    "name": "Вертикальный пылесос проводной",
+    "price": 2536,
+    "oldPrice": 40000,
+    "image": "https://alm-basket-cdn-01.geobasket.net/vol3099/part309991/309991264/images/big/1.webp"
+  }
+]
